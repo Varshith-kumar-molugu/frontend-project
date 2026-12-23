@@ -1,0 +1,8 @@
+{
+  "name": "Northbridge SMS — Student Management System",
+  "description": "Comprehensive academic operations platform for managing students, faculty, courses, attendance, marks, timetables, and institutional reports.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
